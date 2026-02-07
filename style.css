@@ -1,0 +1,175 @@
+:root{
+  --lavender:#e6e6fa;
+  --blue:#6a7fd1;
+  --dark:#2c2f5e;
+}
+
+/* RESET */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+body{
+  background:var(--lavender);
+  color:var(--dark);
+}
+
+/* ================= NAVBAR ================= */
+.navbar{
+  display:grid;
+  grid-template-columns:1fr auto;
+  align-items:center;
+  padding:15px 10%;
+  background:var(--blue);
+  color:white;
+}
+
+.navbar ul{
+  list-style:none;
+  display:grid;
+  grid-auto-flow:column;
+  gap:20px;
+}
+
+.navbar a{
+  color:white;
+  text-decoration:none;
+  font-weight:600;
+}
+
+/* ================= HERO ================= */
+.hero{
+  text-align:center;
+  padding:60px 10%;
+}
+
+.hero h1{
+  font-size:32px;
+  margin-bottom:10px;
+}
+
+.hero p{
+  font-size:16px;
+  opacity:0.9;
+}
+
+/* ================= PRODUCTS ================= */
+.products{
+  padding:40px 10%;
+  text-align:center;
+}
+
+/* PRODUCT GRID – FIXED */
+.product-grid{
+  display:grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap:40px;
+  margin-top:45px;
+}
+
+/* PRODUCT CARD */
+.card{
+  background:white;
+  border-radius:16px;
+  padding:28px 22px 30px;
+
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+
+  width:100%;
+  max-width:300px;
+  min-height:260px;
+
+  box-shadow:0 10px 25px rgba(0,0,0,0.08);
+  transition:transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover{
+  transform:translateY(-5px);
+  box-shadow:0 14px 30px rgba(0,0,0,0.12);
+}
+
+/* PRODUCT IMAGE */
+.product-img{
+  width:140px;
+  height:120px;
+  object-fit:contain;
+  margin-bottom:18px;
+}
+
+/* PRODUCT NAME */
+.card h3{
+  font-size:20px;
+  font-weight:700;
+  margin-bottom:6px;
+}
+
+/* PRICE */
+.card p{
+  font-size:17px;
+  font-weight:600;
+  margin-bottom:18px;
+}
+
+/* ADD TO CART BUTTON */
+.card button{
+  width:100%;
+  padding:14px 0;
+
+  border-radius:10px;
+  background:var(--blue);
+  color:white;
+
+  font-size:15px;
+  font-weight:600;
+  border:none;
+  cursor:pointer;
+
+  margin-top:auto;
+}
+
+.card button:hover{
+  background:#5a6ecb;
+}
+
+/* TOTAL PRICE */
+.total-box{
+  margin-top:50px;
+  font-size:20px;
+  font-weight:700;
+}
+
+/* ================= LOGIN ================= */
+.login-section{
+  display:grid;
+  place-items:center;
+  height:80vh;
+}
+
+.login-box{
+  background:white;
+  padding:30px;
+  border-radius:12px;
+  display:grid;
+  gap:15px;
+  width:300px;
+}
+
+.login-box input{
+  padding:10px;
+  border-radius:6px;
+  border:1px solid #ccc;
+}
+
+.login-box button{
+  background:var(--blue);
+  color:white;
+  border:none;
+  padding:12px;
+  border-radius:6px;
+  cursor:pointer;
+}

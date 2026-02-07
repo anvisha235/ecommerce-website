@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VELMORA</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <h2>VELMORA BAGS</h2>
+  <ul>
+    <li><a href="#">Home</a></li>
+    <li><a href="elogin.html">Login</a></li>
+    <li class="cart">🛒 Cart (<span id="cart-count">0</span>)</li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <h1>Carry Style. Carry Comfort.</h1>
+  <p>Premium handbags and backpacks designed for everyday elegance.</p>
+</section>
+
+<!-- PRODUCTS -->
+<section class="products">
+  <h2>Our Collection</h2>
+  <div class="product-grid">
+
+    <div class="card">
+      <img src="bag1.png" alt="Lavender Handbag" class="product-img">
+      <h3>Lavender Grace Handbag</h3>
+      <p>₹ 3499</p>
+      <button onclick="addToCart(3499)">Add to Cart</button>
+    </div>
+
+    <div class="card">
+      <img src="bag2.png" alt="Blue Backpack" class="product-img">
+      <h3>Azure Trail Backpack</h3>
+      <p>₹ 3999</p>
+      <button onclick="addToCart(3999)">Add to Cart</button>
+    </div>
+
+    <div class="card">
+      <img src="bag3.png" alt="Laptop Backpack" class="product-img">
+      <h3>Urban Sky Laptop Backpack</h3>
+      <p>₹ 4299</p>
+      <button onclick="addToCart(4299)">Add to Cart</button>
+    </div>
+
+  </div>
+
+  <div class="total-box">
+    Total Price: ₹ <span id="total-price">0</span>
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
